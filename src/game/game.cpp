@@ -26,7 +26,7 @@ void Game::run(){
     
     while(isRunning && !frame.shouldClose()){        
         frame.pollEvents();
-        world.update();
+        world.update(isRunning);
         //player.update();
         //renderer.render();
     }

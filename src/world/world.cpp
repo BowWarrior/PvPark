@@ -17,19 +17,13 @@ void World::generate(){
     isGenerated = true;
 }
 
-void World::update(){
+void World::update(bool isRunning){
+    if(!isRunning){
+        return;
+    }
     cout << "updating" << endl;
 }
 
-/*
-World generateWorld(){
-    World world;
-    world.renderDistance = 16;
-    world.spawn = 3.0;
-    //world.testMyPrint(); //keep this here if I want to automatically call the function on object initialization
-    return world;
-}
-*/
 
 void World::testMyPrint(){
     cout << "right now, this is printing the world.cpp testMyPrint() function as well as helloWorld.cpp's printHelloWorld() functions here -> " + printHelloWorld() << endl;

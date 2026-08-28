@@ -15,7 +15,7 @@ class World{
 
         World();
         void generate();
-        void update();
+        void update(bool isRunning);
         void render();
         void save();
         void load(string filename);
