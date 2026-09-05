@@ -97,7 +97,10 @@ void MyFrame::toggleFullscreen() {
     glViewport(0, 0, width, height);
 }
 
-
+//for rendering things with OpenGL
+void MyFrame::swapBuffers(){
+    glfwSwapBuffers(window);
+}
 
 
 bool MyFrame::shouldClose(){

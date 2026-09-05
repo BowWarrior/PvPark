@@ -1,3 +1,5 @@
+// ctrl+shift+p -> Reset IntelliSense Database -> Restart Intellisense for Active File
+
 #include "glad/glad.h"
 #include <GLFW/glfw3.h>
 #include <iostream>

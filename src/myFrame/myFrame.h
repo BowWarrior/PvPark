@@ -14,6 +14,7 @@ public:
     void destroy();
     GLFWwindow* getWindow();
     void toggleFullscreen();
+    void swapBuffers();
 
 private:
     int width;

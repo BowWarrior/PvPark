@@ -9,6 +9,7 @@ SRC = src/main.cpp \
       src/game/game.cpp \
       src/world/world.cpp \
       src/tests/testHelloWorld/helloWorld.cpp \
+      src/gameObjects/Triangle.cpp \
       vendor/glad.c
 
 TARGET = main

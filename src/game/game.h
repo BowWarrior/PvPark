@@ -1,6 +1,7 @@
 #ifndef GAME_H
 #define GAME_H
 
+#include "../gameObjects/Triangle.h"
 #include "../world/world.h"
 #include "../myFrame/myFrame.h"
 

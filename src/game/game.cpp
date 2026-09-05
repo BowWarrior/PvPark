@@ -21,12 +21,19 @@ void Game::init(){
 
 void Game::run(){
     isRunning = true;
+    Triangle triangle = Triangle(3, 4, 5);
+    triangle.generateTriangle();
 
     //main game loop. include things like ticks, etc
-    
     while(isRunning && !frame.shouldClose()){        
         frame.pollEvents();
         world.update(isRunning);
+
+
+        triangle.printLengths(triangle.side1, triangle.side2, triangle.side3);
+        triangle.render();
+        frame.swapBuffers();
+
         //player.update();
         //renderer.render();
     }
